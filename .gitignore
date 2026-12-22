@@ -1,0 +1,5 @@
+# Installed packages (re-created by "npm install")
+node_modules/
+
+# Real secrets. Only ".env.example" should be committed.
+.env
